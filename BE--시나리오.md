@@ -18,3 +18,23 @@
 - POST, header token값이 있어야 겠죠?
 - body content가 있을 것이고
 - _글자수 제한이 500자니까, DB varchar2(500)_
+- card 갯수를 세는 것은 프론트에서 해주면 좋을듯.
+
+### 5page, delete Card
+- delete 사용하는 것이 아니라, 되돌릴수 있게 필드 isDeleted라는 상태를 업데이트하는 컨셉
+
+### 6page, modify Card
+- GET 을 통해서 수정 버튼을 눌렀을 때, DB에서 자원을 가져다 줘야하고
+- Save note 버튼을 클릭했을 떄는, PUT 요청을 통해서 해당 자원을 수정하는 방식으로 이뤄질듯함.
+
+### 7page, Drag Drop Card
+- prestatus, currentstatus같은 변수가 card 객체 있어야, 구별이 가능할듯 함.
+
+### 8page, Acivitiy
+- 몇시간 전까지의 로그를 제공할 것인지 결정해야할듯
+- acivities 테이블이 있으면
+  - 예시:  userid, action,  contents , time
+
+###  9, 10은 선택기능.
+- 일주일 간 개발을 진행을 해보고, 괜찮으면 다음주에 도전한다. 안되면 안함.
+
