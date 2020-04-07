@@ -40,5 +40,5 @@
 - https://nhj12311.tistory.com/44
 - https://jojoldu.tistory.com/267
 - https://velog.io/@minholee_93/Nginx-Reverse-Proxy
-- joinc.co.kr/w/man/12/proxy
-- https://gaumala.com/posts/2018-12-22-using-nginx-as-a-reverse-proxy-and-static-file-server.html
+-https://kamang-it.tistory.com/entry/WebServernginxroot%EB%94%94%EB%A0%89%ED%84%B0%EB%A6%AC-%EB%B3%80%EA%B2%BD%ED%95%98%EA%B8%B0-2
+- https://joinc.co.kr/w/man/12/proxy
