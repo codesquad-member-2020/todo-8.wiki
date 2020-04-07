@@ -11,4 +11,4 @@
   - 3페이지 기능 목록을 공통으로 생각해본다.
 
 ## 배포
-- Mock API는 PostMan을 이용한다.
+- [Mock API](https://todo-8.postman.co/collections/8434867-f0c54a85-ea56-460c-8813-68a286148ed5?version=latest&workspace=e731dbb5-24b5-4cde-a68b-2f18ef67a606)
