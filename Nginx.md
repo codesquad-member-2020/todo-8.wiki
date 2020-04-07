@@ -41,3 +41,4 @@
 - https://jojoldu.tistory.com/267
 - https://velog.io/@minholee_93/Nginx-Reverse-Proxy
 - joinc.co.kr/w/man/12/proxy
+- https://gaumala.com/posts/2018-12-22-using-nginx-as-a-reverse-proxy-and-static-file-server.html
