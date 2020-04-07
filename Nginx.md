@@ -31,6 +31,12 @@
   - 위 설정된 server 이하 환경설정 복사해서 사용하기
 
 
+### Reverse Proxy?
+![](https://media.vlpt.us/images/minholee_93/post/f495f2ed-97eb-480c-9fa4-41f649107026/image.png)
+- 현 프로젝트에서는 클라이언트의 요청을 nginx(웹서버) 80번 포트로 받아서 Springboot가 작동하는 8080포트로 넘겨주는 것을 의미하는 듯.
+- mac에서 위 설정을 거쳐도 왜 8080포트 요청을 받는지 의문.
+
 > 참고
 - https://nhj12311.tistory.com/44
 - https://jojoldu.tistory.com/267
+- https://velog.io/@minholee_93/Nginx-Reverse-Proxy
