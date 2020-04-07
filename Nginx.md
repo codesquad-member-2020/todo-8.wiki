@@ -40,3 +40,4 @@
 - https://nhj12311.tistory.com/44
 - https://jojoldu.tistory.com/267
 - https://velog.io/@minholee_93/Nginx-Reverse-Proxy
+- joinc.co.kr/w/man/12/proxy
