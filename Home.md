@@ -16,6 +16,6 @@
 
 ## 회고
 - [4월-6일-회고/4월-7일-스크럼](https://github.com/codesquad-member-2020/todo-8/wiki/4%EC%9B%94-6%EC%9D%BC-%ED%9A%8C%EA%B3%A0----4%EC%9B%94-7%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [4월-7일-회고/4월-8일-스크럼(https://github.com/codesquad-member-2020/todo-8/wiki/4%EC%9B%94-7%EC%9D%BC-%ED%9A%8C%EA%B3%A0-4%EC%9B%94-8%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [4월-7일-회고/4월-8일-스크럼](https://github.com/codesquad-member-2020/todo-8/wiki/4%EC%9B%94-7%EC%9D%BC-%ED%9A%8C%EA%B3%A0-4%EC%9B%94-8%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [4월-8일-회고/4월-9일-스크럼](https://github.com/codesquad-member-2020/todo-8/wiki/4%EC%9B%94-8%EC%9D%BC-%ED%9A%8C%EA%B3%A0-4%EC%9B%94-9%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [4월-9일-회고/4월-10일-스크럼](https://github.com/codesquad-member-2020/todo-8/wiki/4%EC%9B%94-9%EC%9D%BC-%ED%9A%8C%EA%B3%A0-4%EC%9B%94-10%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
