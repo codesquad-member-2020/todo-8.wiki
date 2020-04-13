@@ -1,3 +1,5 @@
+### EC2 기본 설정
+
 - EC2, ubuntu 18.04 사용
   - Amazon ubuntu는 조금 특이..?
 - Nginx 설치
