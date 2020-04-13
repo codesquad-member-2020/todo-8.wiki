@@ -25,6 +25,7 @@
 - character set UTF-8 세팅
 - database todo 생성
 - 우선 root 유저로 사용하자
+- https://github.com/jojoldu/springboot-webservice/blob/master/tutorial/8_%EC%9A%B4%EC%98%81%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95.md
 
 > 참고
 - https://daddyprogrammer.org/post/2348/aws-ec2-install-nginx-mariadb/
