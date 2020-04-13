@@ -33,3 +33,4 @@
 - https://jojoldu.tistory.com/261
 - https://wlsufld.tistory.com/22
 - https://www.lesstif.com/dbms/mysql/mysql-rhel-centos-ubuntu
+- https://hongsii.github.io/2017/10/15/mysql-%ED%95%9C%EA%B8%80-%EA%B9%A8%EC%A7%90-%EB%AC%B8%EC%A0%9C/
