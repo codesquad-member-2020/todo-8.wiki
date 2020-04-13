@@ -19,8 +19,14 @@
   - 가능하면 이부분 스크립트로 만들어보기
 - 해당 유저로 local에서 연결해보기 (datagrip사용)
 
+### MySQL
+- character set UTF-8 세팅
+- database todo 생성
+- 우선 root 유저로 사용하자
+
 > 참고
 - https://daddyprogrammer.org/post/2348/aws-ec2-install-nginx-mariadb/
 - https://gist.github.com/sshymko/63ee4e9bc685c59a6ff548f1573b9c74
 - https://jojoldu.tistory.com/261
 - https://wlsufld.tistory.com/22
+-https://www.lesstif.com/dbms/mysql/mysql-rhel-centos-ubuntu
